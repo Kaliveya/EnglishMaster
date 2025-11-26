@@ -1,0 +1,5 @@
+{
+  "name": "LinguaFlow 英语大师",
+  "description": "基于 Gemini AI 的自适应英语句子拼写与翻译练习系统。具备智能评分、错误分析及个性化错题本功能。",
+  "requestFramePermissions": []
+}
